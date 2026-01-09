@@ -1,0 +1,272 @@
+@media screen and (max-width: 1900px) {
+    .rich1 {
+        width: 80vh;
+        left: 0;
+    }
+    
+    .second_block {
+        display: none;
+    }
+
+    .mrkt-grid {
+        grid-template-columns: 1fr;
+        column-gap: 10vh;
+    }
+
+    .ln {
+        display: none;
+    }
+
+    .gr {
+        grid-template-columns: 1fr 65%;
+        grid-template-rows: 1fr 10%;
+    }
+}
+
+@media screen and (max-width: 1700px) {
+    .container {
+        max-width: 1420px;
+    }
+
+    .logo {
+        font-size: 20vh;
+    }
+}
+
+@media screen and (max-width: 1500px) {
+    .lg {
+        display: none;
+    }
+    
+    .leaves {
+        display: none;
+    }
+
+    .flex {
+        grid-template-columns: 20% 1fr 20%;
+    }
+
+    .info {
+        grid-column: 2;
+    }
+
+    .container {
+        max-width: 1000px;
+    }
+
+    .can3 {
+        width: 20vh; 
+        height: 20vh;
+    }
+
+    .can4 {
+        width: 10vh; 
+        height: 10vh;
+    }
+
+    .can5 {
+        width: 30vh; 
+        height: 30vh;
+    }
+}
+
+@media screen and (max-width: 1300px) {
+    .gr1 {
+        display: none;
+    }
+
+    .ln1 {
+        display: none;
+    }
+
+    .first_block {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    .container {
+        max-width: 800px;
+    }
+
+    .logo {
+        font-size: 15vh;
+    }
+
+    .navigation ul {
+        display: none;
+    }
+
+    .burger-menu {
+        display: block;
+    }
+
+    .rich1 {
+        width: 60vh;
+    }
+
+    .rich2 {
+        height: 40vh; 
+        top: 40vh;
+    }
+    
+    .text {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 920px) {
+    .rich1 {
+        width: 60vh;
+        left: -25vh;
+        top: 10vh;
+    }
+
+    .rich2 {
+        height: 45vh; 
+        top: 60vh;
+    }
+
+    .container {
+        max-width: 600px;
+    }
+    
+    .logo {
+        line-height: 0.7;
+    }
+
+    .title {
+        font-size: 7vh;
+    }
+
+    .gr {
+        display: none;
+    }
+
+    .ln3 {
+        display: none;
+    }
+
+    .first_block {
+        grid-template-columns: 1fr;
+    }
+
+    .grid {
+        grid-template-columns: 1fr 65%;
+        grid-template-rows: 1fr 10%;
+        width: 40vh;
+    } 
+
+    .r {
+        height: 50vh;
+    }
+
+    .r2 {
+        height: 70vh;
+    }
+
+    .inf {
+        font-size: 3vh;
+    }
+
+    .span-list2 {
+        display: block;
+        display: flex;
+        justify-content: center;
+        margin-top: 3vh;
+    }
+
+    .span-list2 span div{
+        background-color: #ffffff;
+        width: 1vh;
+        height: 1vh;
+        border-radius: 50vh;
+        margin: 0 0.8vh;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        max-width: 450px;
+    }
+
+    .flex {
+        grid-template-columns: 1fr;
+    }
+
+    .rich1 {
+        width: 55vh;
+
+    }
+
+    .rich2 {
+        height: 35vh; 
+        top: 65vh;
+    }
+
+    .info {
+        font-size: 2.6vh;
+    }
+
+    .title {
+        font-size: 5vh;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .rich2 {
+        height: 35vh; 
+        top: 60vh;
+    }
+
+    .container {
+        max-width: 300px;
+    }
+
+    .r {
+        height: 33vh;
+    }
+
+    .r2 {
+        height: 45vh;
+    }
+
+    .inf {
+        font-size: 2.2vh;
+    }
+
+    .grid {
+        grid-template-columns: 1fr 60%;
+        grid-template-rows: 1fr 10%;
+        width: 35vh;
+    }
+
+    .can3 {
+        width: 10vh; 
+        height: 10vh;
+    }
+
+    .can4 {
+        width: 5vh; 
+        height: 5vh;
+    }
+
+    .can5 {
+        width: 20vh; 
+        height: 20vh;
+    }
+
+    .logo {
+        font-size: 10vh;
+    }
+}
+
+@media screen and (max-width: 330px) {
+    .container {
+        max-width: 250px;
+    }
+
+    .grid {
+        width: 25vh;
+    }
+}

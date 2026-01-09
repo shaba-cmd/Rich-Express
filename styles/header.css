@@ -1,0 +1,158 @@
+.burger-menu {
+    position: relative;
+    font-family: 'Times New Roman', Times, serif;
+    display: none;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.burger-icon {
+    display: block;
+    width: 35px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.burger-icon span {
+    display: block;
+    height: 2px;
+    background: #ffffff;
+    margin: 10px 0;
+    transition: 0.3s;
+}
+
+.menu {
+    position: absolute;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: none;
+    background: #f0f0f0;
+    border-radius: 4px;
+    left: -7vh;
+}
+
+#menu-toggle:checked + .burger-icon + .menu {
+    display: block;
+}
+
+.menu > li {
+    padding: 10px 15px;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #001222;
+    display: block;
+}
+
+.navigation {
+    display: flex;
+    justify-content: end;
+    margin-top: 3vh;
+}
+
+.navigation ul, a {
+    display: flex;
+    align-items: center;
+    gap: 12.6vh;
+    list-style: none;
+    text-decoration: none;
+    color: #fff;
+    font-size: 2.6vh;
+}
+
+.logo {
+    font-family: "Bacasime Antique", serif;
+    font-weight: 100;
+    font-size: 25.5vh;
+    margin: 34vh 0;
+    text-align: center;
+    mix-blend-mode: difference;
+    line-height: 0;
+}
+
+.cart {
+    width: 2.8vh;
+
+}
+
+.text {
+    width: 72vh;
+    font-size: 2.6vh;
+    margin-bottom: 10vh;
+}
+
+.rich1 {
+    position: absolute;
+    width: 88vh;
+    top: 0;
+    left: 5vw;
+}
+
+.rich2 {
+    position: absolute;
+    right: 0;
+    top: 51vh;
+    height: 55vh; 
+}
+
+.rain-container {
+    position: absolute;
+    top: -15vh;
+    width: 80vw;
+    height: 120vh;
+    overflow: hidden;
+    z-index: -1000;
+}
+
+.can {
+    position: absolute;
+    top: -10vh;
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    z-index: -1000;
+}
+
+.can3 {
+    left: 50%;
+    background-image: url('../img/rich3.png');
+    width: 35vh; 
+    height: 35vh;
+    animation-duration: 8s;
+    animation-delay: 0.7s;
+}
+
+.can4 {
+    left: 80%;
+    background-image: url('../img/rich4.png');
+    width: 26vh; 
+    height: 26vh;
+    animation-duration: 5s;
+    animation-delay: 2s;
+}
+
+.can5 {
+    left: 1.5%;
+    background-image: url('../img/rich5.png');
+    width: 45vh; 
+    height: 45vh;
+    animation-duration: 6.5s;
+    animation-delay: 1s;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-1vh) rotate(0deg);
+    }
+    100% {
+        transform: translateY(130vh) rotate(360deg);
+    }
+}

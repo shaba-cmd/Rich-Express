@@ -1,0 +1,72 @@
+main {
+    background-color: white;
+    color: #001222;
+}
+
+main h1 {
+    font-size: 9vh;
+    line-height: 0.5;
+}
+
+footer p{
+    color: white;
+}
+
+.footer_link1 {
+    color: white;
+    font-size: 2.6vh;
+    text-decoration: none;
+}
+
+.container {
+    padding: 8vh;
+}
+
+.news {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+   
+}
+
+.news p {
+    width: 45%;
+}
+
+.span-list {
+    display: flex;
+    justify-content: center;
+    margin-top: 3vh;
+}
+
+.span-list span div{
+    background-color: #001222;
+    width: 1vh;
+    height: 1vh;
+    border-radius: 50vh;
+    margin: 0 0.8vh;
+}
+
+@media screen and (max-width: 1000px) {
+    .news p {
+        width: 80vh;
+    }
+
+    .container {
+        padding: 8vh 4vh;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .container h1{
+        font-size: 3.5vh;
+    }
+
+    .container p {
+        font-size: 2.2vh;
+    }
+
+    .Arrow {
+        width: 2vh;
+    }
+}

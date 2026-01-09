@@ -1,0 +1,108 @@
+#about {
+    background-color: white;
+    padding: 7vh 0 0.5vh 0;
+}
+
+.flex {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1.8fr 1fr;
+}
+
+.lg {
+    height: 18vh;
+    justify-self: start;
+}
+
+.info {
+    font-size: 3.2vh;
+    color: #001222;
+    text-align: center;
+}
+
+.leaves {
+    height: 23vh;
+    justify-self: end;
+}
+
+.title {
+    line-height: 0.5;
+    font-size: 10vh;
+    color: #001222;
+}
+
+#market {
+    padding: 9vh 0;
+}
+
+.mrkt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 10vh;
+}
+
+.first_block {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10vh;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 63% 1fr;
+    grid-template-rows: 1fr 10%;
+    column-gap: 2.5vh;
+    justify-items: start;
+    align-items: start;
+}
+
+.pr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.r {
+    height: 33vh;
+
+}
+
+.r2 {
+    height: 45vh;
+}
+
+.r3 {
+    height: 70vh;
+}
+
+.inf {
+    font-size: 2.6vh;
+    line-height: 1.2;
+    margin-top: 7vh;
+}
+
+.inf2 {
+    margin-top: 2vh;
+}
+
+.price {
+    font-size: 2.4vh;
+    align-self: center;
+}
+
+.line {
+    width: 0.1vh;
+    height: 24vh;
+    background-color: #003D73;
+    align-self: center;
+    margin-left: 1vh;
+}
+
+.inf-grid {
+    display: grid;
+    grid-template-rows: 1fr 15.5%;
+}
+
+.span_list2 {
+    display: none;
+}

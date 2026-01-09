@@ -1,0 +1,52 @@
+main {
+    background-color: white;
+    color: #001222;
+}
+
+main h1 {
+    font-size: 9vh;
+    line-height: 0.5;
+}
+
+footer p{
+    color: white; 
+}
+
+.footer_link1 {
+    color: white;
+    font-size: 2.6vh;
+    text-decoration: none;
+}
+
+.container {
+    padding: 8vh;
+}
+
+.pad_cart {
+    display: grid;
+    justify-items: center;
+    padding: 20vh 0 15vh 0;
+}
+
+.pad_cart p {
+    color: rgba(0, 18, 34, 0.5);
+    font-size: 4.5vh;
+}
+
+.busk {
+    width: 6.4vh;
+}
+
+@media screen and (max-width: 500px) {
+    .busk {
+        width: 5vh;
+    }
+
+    .pad_cart p {
+        font-size: 3vh;
+    }
+
+    .Arrow {
+        width: 2vh;
+    }
+}
